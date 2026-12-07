@@ -1,0 +1,17 @@
+file,column,what,replaced_with,cells
+aws_braket/braket_billing_rows_cur_2_0.csv,bill_payer_account_id,AWS identifier,<AWS_ACCOUNT_ID>,7
+aws_braket/braket_billing_rows_cur_2_0.csv,bill_payer_account_name,AWS identifier,<AWS_ACCOUNT_NAME>,7
+aws_braket/braket_billing_rows_cur_2_0.csv,line_item_line_item_description,AWS identifier,<AWS_ACCOUNT_ID>; <CREDIT_ID>,2
+aws_braket/braket_billing_rows_cur_2_0.csv,line_item_resource_id,AWS identifier,<AWS_ACCOUNT_ID>,4
+aws_braket/braket_billing_rows_cur_2_0.csv,line_item_usage_account_id,AWS identifier,<AWS_ACCOUNT_ID>,7
+aws_braket/braket_billing_rows_cur_2_0.csv,line_item_usage_account_name,AWS identifier,<AWS_ACCOUNT_NAME>,7
+aws_braket/braket_billing_rows_cur_2_0.csv,reservation_subscription_id,AWS identifier,<SUBSCRIPTION_ID>,6
+aws_braket/braket_billing_rows_focus_1_2.csv,BillingAccountId,AWS identifier,<AWS_ACCOUNT_ID>,7
+aws_braket/braket_billing_rows_focus_1_2.csv,BillingAccountName,AWS identifier,<AWS_ACCOUNT_NAME>,7
+aws_braket/braket_billing_rows_focus_1_2.csv,ChargeDescription,AWS identifier,<AWS_ACCOUNT_ID>; <CREDIT_ID>,2
+aws_braket/braket_billing_rows_focus_1_2.csv,ResourceId,AWS identifier,<AWS_ACCOUNT_ID>,4
+aws_braket/braket_billing_rows_focus_1_2.csv,SubAccountId,AWS identifier,<AWS_ACCOUNT_ID>,7
+aws_braket/braket_billing_rows_focus_1_2.csv,SubAccountName,AWS identifier,<AWS_ACCOUNT_NAME>,7
+aws_braket/braket_tasks.csv,task_arn,AWS identifier,<AWS_ACCOUNT_ID>,3
+paper_datasets/openquantum_cepheus_jobs.csv,source_files,local path prefix with user name,<PROJECT_ROOT>/,49
+raw_provider_exports/openquantum_cepheus_summary.csv,source_files,local path prefix with user name,<PROJECT_ROOT>/,49

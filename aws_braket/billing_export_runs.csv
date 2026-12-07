@@ -1,0 +1,5 @@
+export,export_run_utc,execution_id,data_generator,focus_version,row_count,braket_rows,rows_cepheus_task,rows_sv1_us_west_1_task,rows_sv1_eu_west_2_task
+FOCUS,2026-12-06T00:21:29.200Z,391c5001-28c0-3125-8bc9-293d281e4def,"Amazon Web Services, Inc.",1.2,4738,0,0,0,0
+FOCUS,2026-12-06T12:04:37.622Z,46ec017c-6654-3785-a85f-b42df0264d14,"Amazon Web Services, Inc.",1.2,5156,0,0,0,0
+FOCUS,2026-12-06T16:38:34.792Z,41f70a1f-dfd4-31af-b9ac-2ebf7dcb48c0,"Amazon Web Services, Inc.",1.2,5538,7,2,1,1
+CUR 2.0,,8e104c75-316e-3d9d-8c2e-79b0dca15f93,"Amazon Web Services, Inc.",,5538,7,2,1,1

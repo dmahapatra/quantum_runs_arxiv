@@ -1,0 +1,68 @@
+task_id,task_arn,region,device_arn,device,status,shots,created_at,ended_at,qubit_count,disable_qubit_rewiring,measured_qubits,simulator_execution_duration_ms,openqasm_source,compiled_program,counts_json,result_schema
+e789f3bd-e701-4709-9006-2df4cb8284ab,arn:aws:braket:us-west-1:<AWS_ACCOUNT_ID>:quantum-task/e789f3bd-e701-4709-9006-2df4cb8284ab,us-west-1,arn:aws:braket:us-west-1::device/qpu/rigetti/Cepheus-1-108Q,Cepheus-1-108Q,COMPLETED,100,2026-12-06T09:57:58.406Z,2026-12-06T09:58:15.676Z,3,False,"[0, 1, 2]",,"OPENQASM 3.0;
+bit[3] b;
+qubit[3] q;
+rz(-1.5707963267948966) q[0];
+rx(-1.5707963267948966) q[0];
+rz(-1.5707963267948966) q[0];
+rz(-1.5707963267948966) q[1];
+rx(-1.5707963267948966) q[1];
+rz(-1.5707963267948966) q[1];
+rz(-1.5707963267948966) q[2];
+rx(-1.5707963267948966) q[2];
+rz(-1.5707963267948966) q[2];
+cz q[2], q[1];
+rz(-1.5707963267948966) q[1];
+rx(-1.5707963267948966) q[1];
+rz(-1.5707963267948966) q[1];
+cz q[1], q[0];
+rz(-1.5707963267948966) q[0];
+rx(-1.5707963267948966) q[0];
+rz(-1.5707963267948966) q[0];
+b[0] = measure q[0];
+b[1] = measure q[1];
+b[2] = measure q[2];","PRAGMA INITIAL_REWIRING ""NAIVE""
+DECLARE ro BIT[3]
+PRAGMA PRESERVE_BLOCK
+RZ(3.141592653589793) 0
+RZ(1.5707963267948966) 1
+RZ(3.141592653589793) 9
+RX(1.5707963267948966) 0
+RX(1.5707963267948966) 1
+RX(1.5707963267948966) 9
+RZ(1.5707963267948966) 0
+RZ(1.5707963267948966) 1
+RZ(1.5707963267948966) 9
+RX(-1.5707963267948966) 0
+RX(-1.5707963267948966) 9
+CZ 1 0
+RZ(3.141592653589793) 0
+RX(1.5707963267948966) 0
+RZ(1.5707963267948966) 0
+RX(-1.5707963267948966) 0
+CZ 0 9
+RZ(3.141592653589793) 9
+RX(1.5707963267948966) 9
+RZ(1.5707963267948966) 9
+RX(-1.5707963267948966) 9
+PRAGMA END_PRESERVE_BLOCK
+MEASURE 1 ro[2]
+MEASURE 0 ro[1]
+MEASURE 9 ro[0]","{""000"": 41, ""001"": 4, ""011"": 5, ""100"": 3, ""101"": 4, ""110"": 2, ""111"": 41}",braket.task_result.gate_model_task_result v1
+bdfdb2dc-30b7-45d8-a0ca-80afef73d5dc,arn:aws:braket:us-west-1:<AWS_ACCOUNT_ID>:quantum-task/bdfdb2dc-30b7-45d8-a0ca-80afef73d5dc,us-west-1,arn:aws:braket:::device/quantum-simulator/amazon/sv1,sv1,COMPLETED,100,2026-12-06T09:57:45.924Z,2026-12-06T09:57:48.013Z,3,False,"[0, 1, 2]",2,"OPENQASM 3.0;
+bit[3] b;
+qubit[3] q;
+h q[2];
+cnot q[2], q[1];
+cnot q[1], q[0];
+barrier q[0], q[1], q[2];
+b[0] = measure q[0];
+b[1] = measure q[1];
+b[2] = measure q[2];",,"{""000"": 55, ""111"": 45}",braket.task_result.gate_model_task_result v1
+b6b93f4a-ee96-40ad-bb82-735fbe00049f,arn:aws:braket:eu-west-2:<AWS_ACCOUNT_ID>:quantum-task/b6b93f4a-ee96-40ad-bb82-735fbe00049f,eu-west-2,arn:aws:braket:::device/quantum-simulator/amazon/sv1,sv1,COMPLETED,1000,2026-12-06T09:26:59.166Z,2026-12-06T09:27:01.442Z,2,False,"[0, 1]",2,"OPENQASM 3.0;
+bit[2] b;
+qubit[2] q;
+h q[0];
+cnot q[0], q[1];
+b[0] = measure q[0];
+b[1] = measure q[1];",,"{""00"": 484, ""11"": 516}",braket.task_result.gate_model_task_result v1
