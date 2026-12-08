@@ -23,6 +23,7 @@ filtered or recomputed. The only changes are the replaced identifiers listed und
 | `aws_braket/braket_billing_rows_cur_2_0.csv` | 7 | The same rows in the CUR 2.0 export, with all 145 columns | AWS Data Exports |
 | `aws_braket/billing_export_runs.csv` | 4 | Each export run, its row count, and how many Braket rows and rows of each task it held | export manifests and files |
 | `REDACTIONS.csv` | 16 | Every column in which a value was replaced, with the number of cells | this cleaning |
+| `scripts/paper_numbers.py` | - | Computes every number in Section IV and Tables I and III of the paper from these files: `python3 scripts/paper_numbers.py .` (needs numpy, pandas and scipy) | - |
 
 ## What was changed
 
